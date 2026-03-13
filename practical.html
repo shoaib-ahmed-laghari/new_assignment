@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+
+<body>
+
+    <p id="text">Hello</p>
+    <button onclick="changeText()">Change Text</button>
+    <hr>
+    <ul id="list">
+        <li>Item 1</li>
+    </ul>
+
+    <button onclick="addItem()">Add Item</button>
+    <button onclick="removeItem()">Remove Item</button>
+    <hr>
+
+    <h1 id="heading">Old Heading</h1>
+    <button onclick="replaceHeading()">Replace Heading</button>
+
+
+    <script>
+        function changeText() {
+            document.getElementById("text").innerText = "Text Changed!";
+        }
+
+        function addItem() {
+            let li = document.createElement("li");
+            li.innerText = "New Item";
+            document.getElementById("list").appendChild(li);
+        }
+
+        function removeItem() {
+            let list = document.getElementById("list");
+            list.removeChild(list.lastElementChild);
+        }
+
+        function replaceHeading() {
+            let newHeading = document.createElement("h1");
+            newHeading.innerText = "New Heading";
+
+            let oldHeading = document.getElementById("heading");
+            oldHeading.replaceWith(newHeading);
+        }
+    </script>
+
+</body>
+
+</html>

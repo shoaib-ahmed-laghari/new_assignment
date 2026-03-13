@@ -1,0 +1,95 @@
+
+Q1. What is DOM?
+Ans: The DOM (Document Object Model) represents HTML as a tree of nodes.
+JavaScript uses it to access and manipulate web page elements dynamically.
+
+Q2. What is DOM Tree Structure?
+Ans: The DOM tree is hierarchical: parents enclose children, and siblings share the same parent.
+
+Q3. Why do we learn DOM?
+Ans: Advantages: update content, change styles, handle interactions.
+Disadvantages if not used: static pages, no interactivity, hard to update content.
+With DOM: JavaScript can modify page dynamically.
+Without DOM: Page content is static.
+Example: Shopping cart updates quantity and total price without page reload.
+
+Q4. Difference between querySelector() and querySelectorAll():
+Ans: querySelector() → first matching element
+querySelectorAll() → all matching elements as a NodeList
+
+Q5. Difference between DOM methods:
+Ans: 1.getElementById() – Selects single element by ID
+document.getElementById("main-header").style.color = "red";
+
+2. getElementsByClassName() – Selects all elements with a class
+let cards = document.getElementsByClassName("card");
+for(let card of cards){ card.style.background = "yellow"; }
+
+3. getElementsByTagName() – Selects all elements with a tag
+let paragraphs = document.getElementsByTagName("p");
+for(let p of paragraphs){ p.style.display = "none"; }
+
+Q6. Write the difference between the following DOM
+Ans: innerHTML
+Definition: Gets or sets HTML content of an element.
+Example:
+document.getElementById("demo").innerHTML = "<b>Hello</b>";
+
+innerText
+Definition: Gets or sets visible text of an element (ignores hidden text).
+Example:
+document.getElementById("demo").innerText = "Hello World";
+
+textContent
+Definition: Gets or sets all text inside an element, including hidden text.
+Example:
+document.getElementById("demo").textContent = "Hello World";
+append()
+Definition: Adds one or more nodes or strings at the end of an element.
+Example:
+document.getElementById("demo").append(" Welcome!");
+
+appendChild()
+Definition: Adds only one node at the end of an element.
+Example:
+let p = document.createElement("p");
+p.textContent = "Hello";
+document.getElementById("demo").appendChild(p);
+
+
+				Part 2 – MCQs
+Q1. What does DOM stand for?
+A) Document Object Model
+
+Q2. Which object represents the entire HTML document?
+B) document
+
+Q3: Which method selects an element using ID?
+C) getElementById()
+
+Q4: Which method selects elements using class name?
+A) getElementsByClassName()
+
+Q5: Which method returns only the first matching element?
+A) querySelector()
+
+Q6: Which property allows adding HTML tags inside content?
+C) innerHTML
+
+Q7: Which method is used to create a new HTML element?
+B) createElement()
+
+Q8: Which method is used to add an element as the last child?
+B) appendChild()
+
+Q9: Which method removes a specific child element?
+Both the remove() and removeChild()
+
+Q10: Which method replaces an existing element with another
+element?
+C) replaceChild()
+
+
+				Part 3 – Practical Tasks 
+
+
